@@ -340,6 +340,15 @@ N/A
 
 ## Talks {data-icon="microphone"}
 
+### Circuit rearrangement in the absence of a population of inhibitory synapses
+
+Vollum Works In Progress
+
+Portland, OR
+
+2026
+
+
 ### Go Nuts for Donuts: Molecular determinants of cerebellar GABAergic donut synapses
 
 Vollum Works In Progress
@@ -450,6 +459,15 @@ Bethesda, MD
 
 ## Teaching Experience {data-icon="chalkboard-teacher"}
 
+### Advanced Topics in Synaptogenesis
+
+Lecture on synapse development on a molecular scale, aimed at upper level neuroscience graduate students.
+
+Portland, OR
+
+2026
+
+
 ### MBL Analytical and Quantitative Light Microscopy
 
 Teaching assistant at the Marine Biological Laboratory AQLM course.
@@ -465,7 +483,7 @@ Hands on dissection of mouse and sheep brains to familiarize incoming graduate s
 
 Portland, OR
 
-2023 - 2025
+2023 - 2026
 
 
 ### Rigor and Reproducibility in Light Microscopy
